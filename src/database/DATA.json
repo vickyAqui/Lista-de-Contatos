@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "img": "https://blog.winesofargentina.com/wp-content/uploads/2021/09/Coxinhas_apertura.jpg",
+    "nome": "Coxinha",
+    "horario": "12:00",
+    "mensagem": "Tudo certo pro almoço? ✓✓"
+  },
+  {
+    "id": "2",
+    "img": "https://amopaocaseiro.com.br/wp-content/uploads/2022/06/yt-063_esfiha-fechada-de-carne_receita.jpg",
+    "nome": "Esfiha",
+    "horario": "12:01",
+    "mensagem": "✓✓"
+  },
+  {
+    "id": "3",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGdt_gMXmSj7Hbr14GwbBq9q4qf91JimRH2w&s",
+    "nome": "Pão de Queijo",
+    "horario": "12:05",
+    "mensagem": "✓✓"
+  },
+  {
+    "id": "4",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJGl159D_b44T8Rwtax17q_ZbbtpqOPDtbLA&s",
+    "nome": "Bolacha",
+    "horario": "12:02",
+    "mensagem": "✓✓"
+  },
+  {
+    "id": "5",
+    "img": "https://www.receiteria.com.br/wp-content/uploads/receitas-de-salgados-para-festa.jpg",
+    "nome": "Salgado",
+    "horario": "12:10",
+    "mensagem": "✓✓"
+  }
+]
